@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE data [
+    <!ELEMENT data (name,class,subject)>
+
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT class (#PCDATA)>
+    <!ELEMENT subject (#PCDATA)>
+]>
+<data>
+<name>laiba </name>
+<class>abc</class>
+<subject>xml</subject>
+</data>

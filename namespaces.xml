@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<personData 
+ xmlns:a="http://game.com/mynamespace" 
+ xmlns:book="http://file.com?pen"
+ > 
+<user id="1" >
+ <a:fname> laiba </a:fname>
+ <lname> iqbal</lname>
+ <class> abc </class>
+</user>
+
+<user id="2" >
+ <book:fname> laiba </book:fname>
+ <lname> iqbal</lname>
+ <class> abc </class>
+</user>
+
+<user id="3">
+ <fname> laiba </fname>
+ <lname> iqbal</lname>
+ <class> abc </class>
+</user>
+
+</personData>

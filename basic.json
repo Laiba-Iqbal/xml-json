@@ -1,0 +1,12 @@
+{
+    "customer": "Alice",
+    "size": "Large",
+    "crust": "Thin",
+    "toppings": ["Cheese", "Pepperoni", "Mushrooms"],
+    "delivery": true,
+    "address": {
+      "street": "123 Main Street",
+      "city": "Pizzaville",
+      "zip": "12345"
+    }
+  }

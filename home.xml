@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<dataset>
+    <std1 id="1">
+        <fname>abc</fname>
+        <class>four</class>
+        <city>423</city>
+    </std1>
+    <std1 id="2">
+        <fname>bcd</fname>
+        <class>four</class>
+        <city>123</city>
+    </std1>
+    <std1 id="3">
+        <fname>abc</fname>
+        <class>three</class>
+        <city>123</city>
+    </std1>
+    <std1 id="4">
+        <fname>pqr</fname>
+        <class>six</class>
+        <city>234</city>
+    </std1>
+</dataset>  

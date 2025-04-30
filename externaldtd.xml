@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student id="s1">
+    <name>Alice</name>
+    <roll>101</roll>
+    <course>Math</course>
+  </student>
+  <student id="s2">
+    <name>Bob</name>
+    <roll>102</roll>
+    <course>Physics</course>
+  </student>
+</students>
